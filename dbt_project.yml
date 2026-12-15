@@ -37,14 +37,16 @@ clean-targets:         # directories to be removed by `dbt clean`
 
 models:
   INFA_TO_DBT_PROD:
-
+    raw:
+      +schema: RAW
+      +materialized: view
     staging:
       +schema: STAGING
       +materialized: view
     marts:
       +schema: MARTS
       +materialzed: table
-      
+
 vars:
   BATCH_ID: 1001
   POP_INFO_ID: 9901
