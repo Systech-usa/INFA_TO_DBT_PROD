@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: healthcare
+    schema: RAW
+
+    tables:
+      - name: CLAIMS_RAW
+      - name: PATIENTS_RAW
+      - name: PROVIDERS_RAW
