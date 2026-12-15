@@ -35,6 +35,16 @@ clean-targets:         # directories to be removed by `dbt clean`
 # continue to be built as views. These settings can be overridden in the individual model files
 # using the `{{ config(...) }}` macro.
 
+models:
+  INFA_TO_DBT_PROD:
+
+    staging:
+      +schema: STAGING
+      +materialized: view
+    marts:
+      +schema: MARTS
+      +materialzed: table
+      
 vars:
   BATCH_ID: 1001
   POP_INFO_ID: 9901
