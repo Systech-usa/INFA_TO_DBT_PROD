@@ -49,7 +49,6 @@ models:
     marts:
       +schema: MARTS
       +materialized: table
-      +transient: false
 
 vars:
   BATCH_ID: 1001
