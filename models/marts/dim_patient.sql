@@ -1,3 +1,5 @@
+{{ config(materialized='table') }}
+
 SELECT
     PATIENT_ID,
     PATIENT_NAME,
