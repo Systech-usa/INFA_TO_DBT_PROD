@@ -1,4 +1,5 @@
-{{ config(materialized='table') }}
+{{ config(materialized='table',
+    schema='marts') }}
 
 SELECT
     PATIENT_ID,
