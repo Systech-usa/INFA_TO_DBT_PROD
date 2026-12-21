@@ -1,6 +1,7 @@
 {{ config(materialized='table',
+    transient='false',
     incremental_strategy='merge',
-    schema='marts') }}
+    schema='MARTS') }}
 
 
 SELECT
