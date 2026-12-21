@@ -1,3 +1,8 @@
+{{ config(materialized='table',
+    incremental_strategy='merge',
+    schema='marts') }}
+
+
 SELECT
     C.CLAIM_ID,
     C.PATIENT_ID,

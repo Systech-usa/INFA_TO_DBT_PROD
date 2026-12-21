@@ -1,3 +1,5 @@
+{{ config(materialized='table') }}
+
 SELECT
     PROVIDER_ID,
     PROVIDER_NAME,

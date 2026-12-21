@@ -1,5 +1,4 @@
-{{ config(materialized='table',
-    transient= false) }}
+{{ config(materialized='table') }}
 
 SELECT
     PATIENT_ID,
