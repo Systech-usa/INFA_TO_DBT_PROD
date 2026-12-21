@@ -3,7 +3,6 @@
     incremental_strategy='merge',
     schema='MARTS') }}
 
-
 SELECT
     C.CLAIM_ID,
     C.PATIENT_ID,
